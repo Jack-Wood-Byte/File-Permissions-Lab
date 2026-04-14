@@ -15,7 +15,7 @@ This repository documents an Active Directory home lab I created to learn Window
 
 ![Software Permissions](images/Software-pemissions.png)
 
-#### 1. Gave full control to IT and IT-admins security groups in share permissions for the 'Software' folder
+#### 1. Gave full control to IT and IT-admins security groups in share permissions of the 'Software' folder
 
 ![Remove inheritance](images/Remove-inheritance.png)
 
@@ -23,6 +23,6 @@ This repository documents an Active Directory home lab I created to learn Window
 
 ![License](images/License-sub-folder.png)
 
-#### 3. Added It-Admins to the Licenses sub-folder NFTS permissions and gave full control
+#### 3. Added IT-Admins to the Licenses sub-folder NFTS permissions and gave full control
 
 
